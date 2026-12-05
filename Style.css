@@ -1,1 +1,79 @@
+/* General webpage appearance */
 
+body {
+    background-color: #e8e8e8;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Main content */
+
+main {
+    background-color: white;
+    width: 70%;
+    margin: auto;
+    padding: 40px;
+}
+
+/* Main heading */
+
+h1 {
+    color: #203864;
+    font-size: 45px;
+    text-align: center;
+}
+
+/* Section headings */
+
+h2 {
+    color: #203864;
+    font-size: 28px;
+    border-bottom: 2px solid #203864;
+    padding-bottom: 10px;
+}
+
+/* Smaller headings */
+
+h3 {
+    color: #365486;
+    font-size: 21px;
+}
+
+/* Paragraphs */
+
+p {
+    line-height: 1.6;
+}
+
+/* Individual sections */
+
+section {
+    margin-bottom: 40px;
+}
+
+/* About Me section */
+
+#about {
+    text-align: center;
+}
+
+/* Lists */
+
+ul {
+    line-height: 1.8;
+}
+
+/* Hyperlinks */
+
+a {
+    color: #203864;
+    font-weight: bold;
+}
+
+/* Contact section */
+
+#contact {
+    text-align: center;
+}
